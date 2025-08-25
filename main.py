@@ -17,7 +17,7 @@ SMTP_PORT = 587
 
 sender_email = os.getenv("sender_email")
 password = os.getenv("password")
-receiver_email = "arnovisua@gmail.com"
+receiver_email = "receiver@email.com"
 
 if os.path.exists("seen_movies.json"):
     with open("seen_movies.json", "r", encoding="utf-8") as f:
@@ -75,4 +75,5 @@ Disfrútala carnal."""
     with open("seen_movies.json", "w", encoding="utf-8") as f:
         json.dump(seen_movies, f, ensure_ascii= False, indent=4)
 else:
+
     print("No hay peliculas nuevas para ver")
